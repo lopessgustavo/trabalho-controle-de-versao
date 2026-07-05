@@ -1,0 +1,16 @@
+# Arquivos locais do Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Arquivos de state (contêm dados sensíveis — não versionar)
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Arquivos de variáveis com valores sensíveis
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Planos de execução
+*.tfplan
